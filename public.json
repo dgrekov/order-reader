@@ -1,0 +1,18 @@
+{
+  "client_id": "https://dgrekov.github.io/order-reader/public.json",
+  "client_name": "Household order reader",
+  "client_uri": "https://dgrekov.github.io/order-reader/",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback",
+    "http://localhost:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid email customer-account-api:full customer-account-mcp-api:full"
+}
