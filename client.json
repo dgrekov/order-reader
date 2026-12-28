@@ -1,0 +1,32 @@
+{
+  "client_id": "https://dgrekov.github.io/order-reader/client.json",
+  "client_name": "Household order reader",
+  "client_uri": "https://dgrekov.github.io/order-reader/",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback",
+    "http://localhost:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "ES256",
+  "scope": "openid email customer-account-api:full customer-account-mcp-api:full",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "4-ALXS-fYa2hsbedXQw3uK_ZdqUIDfgyjvQ6Zb8zw3s",
+        "y": "px8OveITvaACj8EXr06VLeRL4cT-ckh8y6SGndaXlaw",
+        "alg": "ES256",
+        "use": "sig",
+        "kid": "order-reader-1"
+      }
+    ]
+  }
+}
